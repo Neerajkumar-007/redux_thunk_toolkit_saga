@@ -1,0 +1,45 @@
+.app {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.app-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.75rem;
+  padding: 0.85rem 1.25rem;
+  border-bottom: 1px solid var(--border);
+  background: var(--code-bg);
+}
+
+.app-nav__brand {
+  font-weight: 600;
+  color: var(--text-h);
+  margin-right: 0.5rem;
+}
+
+.app-nav__link {
+  color: var(--text);
+  text-decoration: none;
+  padding: 0.35rem 0.65rem;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+.app-nav__link:hover {
+  background: var(--accent-bg);
+  color: var(--text-h);
+}
+
+.app-nav__link--active {
+  background: var(--accent-bg);
+  color: var(--text-h);
+  border: 1px solid var(--accent-border);
+}
+
+.app-main {
+  flex: 1;
+}
